@@ -1,0 +1,30 @@
+show_link = ["user1"]
+
+[general]
+prefer_ipv6 = false
+fast_mode = true
+use_middle_proxy = false
+
+[general.modes]
+classic = false
+secure = false
+tls = true
+
+[server]
+port = 443
+listen_addr_ipv4 = "0.0.0.0"
+listen_addr_ipv6 = "::"
+
+[censorship]
+tls_domain = "max.ru"
+mask = true
+mask_port = 443
+fake_cert_len = 2048
+
+[access.users]
+user1 = "b444d4cc0b1e6baf4d5d05add435521a"
+
+[[upstreams]]
+type = "direct"
+enabled = true
+weight = 10
